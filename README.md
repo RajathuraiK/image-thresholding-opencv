@@ -59,9 +59,9 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 
 ## Developed By
 
-**Name:** ____________________________
+**Name:** Rajathurai K
 
-**Register No:** ______________________
+**Register No:** 212225100036
 
 ## Output
 
@@ -77,6 +77,8 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 - A fixed threshold value is used for segmentation.
 - Pixels are classified as foreground or background.
 
+![alt text](output-01.png)
+
 ### Adaptive Thresholding
 
 - Original image is displayed.
@@ -85,6 +87,8 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 - Threshold values vary across different regions of the image.
 - Suitable for images with uneven illumination.
 
+![alt text](output-02.png)
+
 ### Otsu's Thresholding
 
 - Original image is displayed.
@@ -92,7 +96,14 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 - Optimal threshold value is calculated automatically.
 - Produces improved segmentation for bimodal histograms.
 
+![alt text](output-03.png)
+
 
 ## Result
 
 Thus, image segmentation is successfully performed using **Global Thresholding, Adaptive Thresholding, and Otsu's Thresholding** techniques in OpenCV. 
+
+# Developed By:
+
+## Name: Rajathurai K
+## Reg.no: 212225100036
